@@ -1,0 +1,18 @@
+import type { Game } from '~/Types/Home/Home'
+
+const GameData: Game[] =
+    [
+        {
+            "img": "/GameName/lotto_54.png",
+            "alt": "logo_54"
+        },
+        {
+            "img": "/GameName/lotto_169.png",
+            "alt": "loto_169"
+        },
+        {
+            "img": "/GameName/keno.png",
+            "alt": "keno"
+        }
+    ];
+export default GameData;

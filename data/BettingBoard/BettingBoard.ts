@@ -1,0 +1,114 @@
+
+import type  { BettingBoard } from '~/Types/BettingBoard/BettingBoard'
+
+export const headerData: BettingBoard[] = [
+    {
+        "label": "RED",
+        "class": "col-span-3 bg-red-500 text-white flex items-center justify-center hover:shadow-[inset_0_0_30px_15px_#ff5]",
+        "ratio": "1:2"
+    },
+    {
+        "label": "BLACK",
+        "class": "col-span-3 bg-black text-white flex items-center justify-center hover:shadow-[inset_0_0_30px_15px_#ff5]",
+        "ratio": "1:2"
+    }
+];
+
+export const leftColumnData: BettingBoard[] = [
+    {
+        "label": "0",
+        "class": "row-span-3 bg-[rgb(0,119,75)] text-white flex items-center justify-center hover:shadow-[inset_0_0_30px_15px_#ff5]",
+        "ratio": "1:2"
+    }
+];
+
+export const mainGridData: BettingBoard[] = [
+    {
+        "label": "3",
+        "class": "bg-white text-red-500 flex items-center justify-center hover:shadow-[inset_0_0_30px_15px_#ff5]",
+        "ratio": "1:2"
+    },
+    {
+        "label": "6",
+        "class": "bg-white text-red-500 flex items-center justify-center hover:shadow-[inset_0_0_30px_15px_#ff5]",
+        "ratio": "1:2"
+    },
+    {
+        "label": "9",
+        "class": "bg-white text-black flex items-center justify-center hover:shadow-[inset_0_0_30px_15px_#ff5]",
+        "ratio": "1:2"
+    },
+    { 
+        "label": "12",
+        "class": "bg-white text-black flex items-center justify-center hover:shadow-[inset_0_0_30px_15px_#ff5]",
+        "ratio": "1:2"
+    },
+    {
+        "label": "A",
+        "class": "bg-[rgb(0,119,75)]  text-white flex items-center justify-center hover:shadow-[inset_0_0_30px_15px_#ff5]",
+        "ratio": "1:2"
+    },
+    {
+        "label": "2",
+        "class": "bg-white text-red-500 flex items-center justify-center hover:shadow-[inset_0_0_30px_15px_#ff5]",
+        "ratio": "1:2"
+    },
+    {
+        "label": "5",
+        "class": "bg-white text-red-500 flex items-center justify-center hover:shadow-[inset_0_0_30px_15px_#ff5]",
+        "ratio": "1:2"
+    },
+    {
+        "label": "8",
+        "class": "bg-white text-black flex items-center justify-center hover:shadow-[inset_0_0_30px_15px_#ff5]",
+        "ratio": "1:2"
+    },
+    {
+        "label": "11",
+        "class": "bg-white text-black flex items-center justify-center hover:shadow-[inset_0_0_30px_15px_#ff5]",
+        "ratio": "1:2"
+    },
+    {
+        "label": "B",
+        "class": "bg-[rgb(0,119,75)]  text-white flex items-center justify-center hover:shadow-[inset_0_0_30px_15px_#ff5]",
+        "ratio": "1:2"
+    },
+    {
+        "label": "1",
+        "class": "bg-white text-red-500 flex items-center justify-center hover:shadow-[inset_0_0_30px_15px_#ff5]",
+        "ratio": "1:2"
+    },
+    {
+        "label": "4",
+        "class": "bg-white text-red-500 flex items-center justify-center hover:shadow-[inset_0_0_30px_15px_#ff5]",
+        "ratio": "1:2"
+    },
+    {
+        "label": "7",
+        "class": "bg-white text-black flex items-center justify-center hover:shadow-[inset_0_0_30px_15px_#ff5]",
+        "ratio": "1:2"
+    },
+    {
+        "label": "10",
+        "class": "bg-white text-black flex items-center justify-center hover:shadow-[inset_0_0_30px_15px_#ff5]",
+        "ratio": "1:2"
+    },
+    {
+        "label": "C",
+        "class": "bg-[rgb(0,119,75)]  text-white flex items-center justify-center hover:shadow-[inset_0_0_30px_15px_#ff5]",
+        "ratio": "1:2"
+    }
+];
+
+export const footerData: BettingBoard[] = [
+    {
+        "label": "EVENT",
+        "class": "col-span-3 bg-yellow-400 flex items-center justify-center hover:shadow-[inset_0_0_30px_15px_#ff5]",
+        "ratio": "1:2"
+    },
+    {
+        "label": "ODD",
+        "class": "col-span-3 bg-green-700 flex items-center justify-center hover:shadow-[inset_0_0_30px_15px_#ff5]",
+        "ratio": "1:2"
+    }
+];

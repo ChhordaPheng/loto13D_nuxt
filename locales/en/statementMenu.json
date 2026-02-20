@@ -1,0 +1,13 @@
+{
+    "no": "No",
+    "roundingNo": "Rounding No",
+    "loginID": "Login ID",
+    "account": "Account",
+    "game": "Game",
+    "currency": "Currency",
+    "bet": "Bet",
+    "validBet": "Valid Bet",
+    "commission": "Commission",
+    "result": "Result",
+    "winLost": "Win/Lost"
+}

@@ -1,0 +1,11 @@
+{
+    "no": "No",
+    "transactionNo": "Transaction No",
+    "remark": "Remark",
+    "operateTime": "Operate Time",
+    "Tournover": "Tournover",
+    "ValidTournover": "Valid Tournover",
+    "winLost": "Net W/L",
+    "commission": "Comm",
+    "balance": "Balance"
+}
